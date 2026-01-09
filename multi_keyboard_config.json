@@ -1,0 +1,51 @@
+{
+  "apps": [
+    {
+      "id": "example-uuid-1",
+      "path": "/System/Applications/Calendar.app",
+      "hotkey": "space+r",
+      "enabled": true,
+      "params": {}
+    }
+  ],
+  "folders": [
+    {
+      "id": "example-uuid-2",
+      "path": "/Users/Shared",
+      "hotkey": "cmd+1",
+      "enabled": true,
+      "params": {}
+    }
+  ],
+  "files": [
+    {
+      "id": "example-uuid-3",
+      "path": "/Users/Shared/example.txt",
+      "hotkey": "ctrl+1",
+      "enabled": false,
+      "params": {}
+    }
+  ],
+  "windows": [
+    {
+      "id": "example-uuid-4",
+      "path": "",
+      "hotkey": "space+1",
+      "enabled": true,
+      "params": {
+        "width": 80,
+        "height": 80
+      }
+    }
+  ],
+  "urls": [
+    {
+      "id": "example-uuid-5",
+      "path": "https://www.google.com",
+      "hotkey": "space+w",
+      "enabled": true,
+      "params": {}
+    }
+  ]
+}
+
